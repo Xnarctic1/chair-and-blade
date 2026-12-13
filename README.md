@@ -1,6 +1,6 @@
 # Chair & Blade
 
-![Chair & Blade Booking Platform](Chair & Blade - showcase.png
+![Chair & Blade Booking Platform](chair-and-blade-showcase.png)
 
 A booking website for a fictional barbershop, built with Laravel 13, Blade, Tailwind CSS 4, Vite, and SQLite.
 
