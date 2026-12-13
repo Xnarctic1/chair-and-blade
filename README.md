@@ -1,6 +1,5 @@
 # Chair & Blade
 
-REPLACE WITH:
 ![Chair & Blade Booking Platform](chair-and-blade-showcase.png)
 
 ## 🌐 Live Demo
