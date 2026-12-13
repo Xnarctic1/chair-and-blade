@@ -1,6 +1,33 @@
 # Chair & Blade
 
+REPLACE WITH:
 ![Chair & Blade Booking Platform](chair-and-blade-showcase.png)
+
+## 🌐 Live Demo
+
+**[Launch Chair & Blade](https://p01--chair-and-blade--7bd8h2fj5pd2.code.run)**
+
+### Try the application
+
+- Browse barbershop services and prices.
+- Register and manage your customer account.
+- Select an available appointment date and time.
+- Complete a booking through Stripe Checkout.
+- View your confirmed appointments.
+
+### 💳 Test Payment Details
+
+| Field | Value |
+|---|---|
+| Card number | 4242 4242 4242 4242 |
+| Expiry date | Any future date |
+| CVC | Any three digits |
+
+> **Portfolio Demo:** Chair & Blade is a fictional
+> barbershop. All appointments are simulated and payments
+> use Stripe test mode. No real money is charged.
+> Please use fictional personal information.
+> Actual email delivery is disabled in the hosted demo.
 
 A booking website for a fictional barbershop, built with Laravel 13, Blade, Tailwind CSS 4, Vite, and SQLite.
 
