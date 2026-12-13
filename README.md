@@ -1,5 +1,7 @@
 # Chair & Blade
 
+![Chair & Blade Booking Platform](Chair & Blade - showcase.png
+
 A booking website for a fictional barbershop, built with Laravel 13, Blade, Tailwind CSS 4, Vite, and SQLite.
 
 Customers can browse services, choose an available time, pay through Stripe Checkout, and manage their appointments. Admins can search and filter bookings. Confirmation and reminder emails run through Laravel's scheduler.
