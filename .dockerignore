@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+!.env.example
+node_modules
+vendor
+public/hot
+storage/logs/*
+database/*.sqlite*
+auth.json
+.DS_Store
