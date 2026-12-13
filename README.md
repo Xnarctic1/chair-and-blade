@@ -29,7 +29,7 @@ REPLACE WITH:
 > Please use fictional personal information.
 > Actual email delivery is disabled in the hosted demo.
 
-A booking website for a fictional barbershop, built with Laravel 13, Blade, Tailwind CSS 4, Vite, and SQLite.
+A full-stack appointment booking platform for a fictional barbershop, built with Laravel 13, Blade, Tailwind CSS 4, Vite, Stripe and MySQL. SQLite is supported for local development and automated testing.
 
 Customers can browse services, choose an available time, pay through Stripe Checkout, and manage their appointments. Admins can search and filter bookings. Confirmation and reminder emails run through Laravel's scheduler.
 
@@ -140,3 +140,47 @@ Run the scheduler every minute:
 ```
 
 This is a portfolio demo with fictional services. Multiple barbers, holiday closures, customer cancellations, and refunds are not implemented.
+
+## 🚀 Cloud Deployment
+
+The application is deployed on Northflank using a
+containerised production environment.
+
+| Component | Technology |
+|---|---|
+| Hosting | Northflank |
+| Containerisation | Docker |
+| Runtime | PHP 8.5 |
+| Web server | Apache |
+| Production database | MySQL |
+| Payments | Stripe Checkout |
+| Payment verification | Signed Stripe webhooks |
+| Security | HTTPS / TLS |
+| CI/CD | GitHub and Northflank |
+| Task scheduling | Laravel Scheduler |
+
+### Automated Background Tasks
+
+A dedicated scheduled job executes Laravel's scheduler
+every minute to process:
+
+- Payment reconciliation
+- Expired booking reservations
+- Appointment confirmation emails
+- Appointment reminders
+
+Email processing is supported, but external email delivery
+is disabled in the public demonstration environment.
+
+### Production Security
+
+- Environment variables managed through secret groups
+- Dedicated database credentials
+- Role-based administrator access
+- Signed Stripe webhook verification
+- HTTPS encryption
+- Production debug mode disabled
+
+Changes pushed to the main branch automatically trigger
+a new Docker build and deployment.
+
